@@ -75,7 +75,6 @@ Demo username: `admin`
 
 Demo password: `Admin@123`
 
-Change the demo password before sharing the project.
 
 ## Developed For
 Python Programming Course
