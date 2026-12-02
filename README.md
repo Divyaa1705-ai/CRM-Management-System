@@ -63,8 +63,9 @@ pip install -r requirements.txt
 ```
 
 4. Create the MySQL database using the provided SQL backup.
-5. Configure the database connection settings in `config.py`.
-6. Run the application:
+5. Copy `config.example.py` and rename the copy to `config.py`. Open it and enter your own MySQL username and password.
+6. Create the demo admin account (run from the main project folder):
+   python -m database.create_admin
 
 ```bash
 python main.py
